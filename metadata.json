@@ -1,0 +1,6 @@
+{
+  "name": "A Little World Made for Faila",
+  "description": "An extraordinary 18th birthday interactive surprise website dedicated to Syeda Faila Batool Kazmi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
